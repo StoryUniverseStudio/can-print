@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
+  "schema": 1,
+  "name": "can-print",
+  "title": "Can print",
+  "description": "Made-up drink can designs for Blender and Cycles, printed over bare metal.",
+  "version": "1.0.0",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/can-print",
+  "tags": ["beverage", "can", "drink", "label", "modern", "print", "soda"],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {"tested": "5.3"},
+  "interface": {
+    "offers": [
+      {"name": "Cola can print", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Dark can lettering", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Diet cola can print", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Grape can print", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Lemon-lime can print", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Orange can print", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "Root beer can print", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]},
+      {"name": "White can lettering", "kind": "material", "file": "Can print.blend", "attributes": ["cavity", "grime", "wear"]}
+    ]
+  }
+}
